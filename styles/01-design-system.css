@@ -1,0 +1,40 @@
+:root {
+  color-scheme: dark;
+  --ink: #101010;
+  --panel: #171615;
+  --panel-raised: #201e1c;
+  --paper: #f4f0e9;
+  --muted: #aaa39a;
+  --red: #d72b35;
+  --red-deep: #7d111a;
+  --gold: #d8b66d;
+  --line: rgba(244, 240, 233, .14);
+  --content-width: 1180px;
+  --page-gutter: clamp(1.25rem, 6vw, 6rem);
+  --ease-out: cubic-bezier(.2, .75, .25, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: "DM Sans", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--red); color: white; }
+a { color: inherit; text-decoration: none; }
+button, a { -webkit-tap-highlight-color: transparent; }
+.section-wrap { width: min(var(--content-width), calc(100% - 2 * var(--page-gutter))); margin-inline: auto; }
+.section-kicker, .eyebrow, .hero-index, .hero-bottomline, .fact-label, .fact-number, .lineage-relation, .lineage-number, .art-caption, .art-side-label {
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
