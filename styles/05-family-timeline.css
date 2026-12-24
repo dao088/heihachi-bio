@@ -1,0 +1,18 @@
+.lineage { padding-block: clamp(5rem, 9vw, 8rem); }
+.lineage-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 3rem; }
+.lineage-heading > p { max-width: 330px; margin: 0 0 .4rem; color: var(--muted); font-size: .9rem; line-height: 1.7; }
+.lineage-grid { display: grid; grid-template-columns: 1fr 32px 1fr 32px 1fr; align-items: center; gap: clamp(.5rem,1.5vw,1.25rem); }
+.lineage-card { position: relative; min-height: 245px; padding: 1.8rem; overflow: hidden; border: 1px solid var(--line); background: linear-gradient(145deg,#1c1a18,#131211); transition: transform .25s var(--ease-out), border-color .25s ease, background .25s ease; }
+.lineage-card:hover { transform: translateY(-5px); border-color: rgba(216,182,109,.52); background: linear-gradient(145deg,#241d1a,#171413); }
+.lineage-card::after { position: absolute; right: -24px; bottom: -44px; color: rgba(216,182,109,.055); content: "M"; font-family: Georgia,serif; font-size: 13rem; line-height: 1; }
+.lineage-card.lineage-featured { border-color: rgba(215,43,53,.56); background: linear-gradient(145deg,#281718,#171312); }
+.lineage-number { position: absolute; top: 1.5rem; right: 1.5rem; color: #77716a; }
+.lineage-relation { display: inline-block; padding: .35rem .5rem; background: rgba(215,43,53,.14); color: #ed6a70; font-size: .55rem; }
+.lineage-card h3 { position: relative; z-index: 1; margin: 2.4rem 0 .65rem; font-size: clamp(2.2rem,4vw,3.8rem); line-height: .83; }
+.lineage-card p { position: relative; z-index: 1; max-width: 260px; margin: 0; color: var(--muted); font-size: .76rem; line-height: 1.6; }
+.lineage-connector { color: var(--gold); text-align: center; }
+.quote-section { position: relative; padding: clamp(4rem,9vw,8rem) var(--page-gutter); overflow: hidden; text-align: center; background: radial-gradient(ellipse at 50% 100%,rgba(125,17,26,.36),transparent 65%),#151211; }
+.quote-mark { color: var(--red); font-family: Georgia,serif; font-size: 5rem; line-height: .7; }
+.quote-section blockquote { margin: 1rem 0 1.25rem; font-size: clamp(2.8rem,7vw,6.6rem); line-height: .95; }
+.quote-section blockquote em { color: var(--gold); font-style: normal; }
+.quote-section p { color: #8d847c; font-size: .62rem; font-weight: 700; letter-spacing: .24em; }
