@@ -56,6 +56,8 @@ h2 { margin: 0; font-size: clamp(2.6rem, 6vw, 4.7rem); line-height: .9; }
 h3 { margin: 0 0 .6rem; font-size: clamp(1.65rem, 3.2vw, 2.4rem); line-height: 1; }
 .event-card > p:not(.event-era) { max-width: 660px; margin: 0; color: #bcb6ad; font-size: .88rem; line-height: 1.75; }
 .event-tag { display: inline-block; margin-top: 1rem; color: var(--gold); font-size: .56rem; font-weight: 700; letter-spacing: .13em; }
+.save-event { float: right; min-height: 36px; margin-top: .55rem; padding: 0 .65rem; border: 1px solid var(--line); background: transparent; color: var(--muted); font: inherit; font-size: .68rem; cursor: pointer; }
+.save-event:hover, .save-event.is-saved { border-color: var(--gold); color: var(--gold); }
 .closing { display: flex; justify-content: space-between; align-items: center; padding: 1.8rem clamp(1.25rem, 7vw, 7rem); border-top: 1px solid var(--line); background: #171513; }
 .closing p, footer span:first-child { margin: 0; color: var(--gold); font-size: .63rem; font-weight: 700; letter-spacing: .16em; }
 .closing a, footer span:last-child { color: var(--muted); font-size: .72rem; }

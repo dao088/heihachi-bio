@@ -2,14 +2,44 @@ const filterButtons = document.querySelectorAll(".filter");
 const events = document.querySelectorAll(".event");
 const searchInput = document.querySelector("#event-search");
 const resultsCount = document.querySelector("#results-count");
+const savedEvents = new Set(JSON.parse(localStorage.getItem("mishima-saved-events") || "[]"));
 let activeFilter = "all";
+
+document.querySelectorAll(".save-event").forEach((button, index) => {
+  const event = events[index];
+  const eventId = `event-${index + 1}`;
+  const isSaved = savedEvents.has(eventId);
+  button.dataset.eventId = eventId;
+  button.setAttribute("aria-pressed", String(isSaved));
+  button.classList.toggle("is-saved", isSaved);
+  button.querySelector("span").textContent = isSaved ? "Guardado" : "Guardar";
+  button.textContent = `${isSaved ? "★" : "☆"} `;
+  const label = document.createElement("span");
+  label.textContent = isSaved ? "Guardado" : "Guardar";
+  button.append(label);
+  event.dataset.saved = String(isSaved);
+
+  button.addEventListener("click", () => {
+    const save = !savedEvents.has(eventId);
+    if (save) savedEvents.add(eventId);
+    else savedEvents.delete(eventId);
+    event.dataset.saved = String(save);
+    button.setAttribute("aria-pressed", String(save));
+    button.classList.toggle("is-saved", save);
+    button.firstChild.textContent = save ? "★ " : "☆ ";
+    label.textContent = save ? "Guardado" : "Guardar";
+    localStorage.setItem("mishima-saved-events", JSON.stringify([...savedEvents]));
+    updateEvents();
+  });
+});
 
 function updateEvents() {
   const query = searchInput.value.trim().toLocaleLowerCase("es");
   let visibleCount = 0;
 
   events.forEach((event) => {
-    const matchesCharacter = activeFilter === "all" || event.dataset.characters.split(" ").includes(activeFilter);
+    const matchesCharacter = activeFilter === "all" ||
+      (activeFilter === "saved" ? savedEvents.has(event.querySelector(".save-event").dataset.eventId) : event.dataset.characters.split(" ").includes(activeFilter));
     const matchesQuery = event.textContent.toLocaleLowerCase("es").includes(query);
     event.hidden = !(matchesCharacter && matchesQuery);
     if (!event.hidden) visibleCount += 1;
