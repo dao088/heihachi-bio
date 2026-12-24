@@ -3,114 +3,61 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101010">
-  <meta name="description" content="Biografía y legado de Heihachi Mishima, leyenda de Tekken.">
-  <title>Heihachi Mishima — Archivo Mishima</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/01-design-system.css">
-  <link rel="stylesheet" href="styles/02-hero-refinement.css">
-  <link rel="stylesheet" href="styles/03-navigation.css">
-  <link rel="stylesheet" href="styles/04-biography-reading.css">
-  <link rel="stylesheet" href="styles/05-family-timeline.css">
-  <link rel="stylesheet" href="styles/06-mobile-layout.css">
-  <link rel="stylesheet" href="styles/07-accessibility.css">
-  <link rel="stylesheet" href="styles/08-interactions.css">
-  <link rel="stylesheet" href="styles/09-visual-polish.css">
-  <link rel="stylesheet" href="styles/10-footer.css">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="Explora las etapas clave del legado Mishima en Tekken.">
+  <title>El archivo Mishima — Cronología</title>
+  <link rel="stylesheet" href="styles/story-archive.css">
+  <script src="scripts/story-archive.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Saltar al contenido</a>
-  <header class="topbar">
-    <a class="brand" href="#top" aria-label="Archivo Mishima, inicio">
-      <span class="brand-mark" aria-hidden="true">M</span>
-      <span>ARCHIVO <b>MISHIMA</b></span>
-    </a>
-    <nav class="site-nav" aria-label="Navegación principal">
-      <a href="#biografia">Biografía</a>
-      <a href="#linaje">Linaje</a>
-      <a href="#datos">Ficha</a>
-    </nav>
-    <a class="nav-cta" href="#biografia">Conocer su historia <span aria-hidden="true">↘</span></a>
+  <a class="skip-link" href="#timeline">Saltar a la cronología</a>
+  <header class="masthead">
+    <a class="wordmark" href="#top"><span>M</span> ARCHIVO MISHIMA</a>
+    <a class="back-link" href="bio.html">Biografía de Heihachi <span aria-hidden="true">↗</span></a>
   </header>
-
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> The King of Iron Fist</p>
-        <h1 id="hero-title">Heihachi<br><span>Mishima</span></h1>
-        <p class="hero-deck">El patriarca. El luchador. La voluntad que forjó una dinastía.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#biografia">Explorar biografía <span aria-hidden="true">↓</span></a>
-          <span class="hero-index">ARCHIVO 01 <i></i> MISHIMA ZAIBATSU</span>
-        </div>
-      </div>
-      <div class="hero-art" role="img" aria-label="Emblema gráfico original con la inicial de Mishima">
-        <div class="art-ring art-ring-outer"></div>
-        <div class="art-ring art-ring-inner"></div>
-        <div class="art-sun"></div>
-        <span class="art-letter" aria-hidden="true">M</span>
-        <span class="art-caption">EST. MISHIMA</span>
-        <span class="art-side-label">IRON FIST / JAPAN</span>
-      </div>
-      <div class="hero-bottomline"><span>FUERZA · LEGADO · AMBICIÓN</span><span>SCROLL PARA DESCUBRIR <b aria-hidden="true">↓</b></span></div>
+  <main id="top">
+    <section class="intro">
+      <p class="kicker">DOSSIER 001 <span></span> SAGA MISHIMA</p>
+      <h1>Una familia.<br><em>Una guerra.</em></h1>
+      <p class="intro-copy">Sigue los momentos que transformaron una disputa familiar en el conflicto central del Torneo del Rey del Puño de Hierro.</p>
+      <a class="explore" href="#timeline">Recorrer cronología <span aria-hidden="true">↓</span></a>
     </section>
-
-    <section class="intro section-wrap" id="biografia" aria-labelledby="bio-title">
-      <div class="section-heading">
-        <p class="section-kicker">01 / PERFIL</p>
-        <h2 id="bio-title">Una vida forjada<br>en <em>combate.</em></h2>
+    <section class="timeline" id="timeline" aria-labelledby="timeline-title">
+      <div class="section-title">
+        <div><p class="kicker">EL LEGADO, EN ORDEN</p><h2 id="timeline-title">Puntos de quiebre</h2></div>
+        <p>Una guía de la historia familiar, sin revelar cada giro de la saga.</p>
       </div>
-      <div class="bio-copy">
-        <p class="bio-lead">Heihachi Mishima es uno de los combatientes más temidos y figuras centrales del universo <em>Tekken</em>.</p>
-        <p>Maestro del estilo Mishima de karate y líder de la Mishima Zaibatsu, construyó su poder con disciplina implacable y una ambición sin límites. Su historia familiar —marcada por rivalidades, traiciones y enfrentamientos— convirtió el legado Mishima en el corazón de la saga.</p>
-        <p>Es padre de Kazuya Mishima y abuelo de Jin Kazama. Más que un líder, Heihachi es una voluntad inquebrantable que desafía a cada generación a superar la anterior.</p>
-        <a class="text-link" href="#linaje">Seguir el linaje Mishima <span aria-hidden="true">↗</span></a>
+      <div class="filters" role="group" aria-label="Filtrar cronología por personaje">
+        <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+        <button class="filter" type="button" data-filter="heihachi" aria-pressed="false">Heihachi</button>
+        <button class="filter" type="button" data-filter="kazuya" aria-pressed="false">Kazuya</button>
+        <button class="filter" type="button" data-filter="jin" aria-pressed="false">Jin</button>
       </div>
-    </section>
-
-    <section class="facts-band" id="datos" aria-label="Datos de Heihachi Mishima">
-      <div class="fact"><span class="fact-number">01</span><span class="fact-label">Nacionalidad</span><strong>Japonesa</strong></div>
-      <div class="fact"><span class="fact-number">02</span><span class="fact-label">Estilo de combate</span><strong>Karate Mishima</strong></div>
-      <div class="fact"><span class="fact-number">03</span><span class="fact-label">Organización</span><strong>Mishima Zaibatsu</strong></div>
-      <div class="fact"><span class="fact-number">04</span><span class="fact-label">Familia</span><strong>Kazuya · Jin</strong></div>
-    </section>
-
-    <section class="lineage section-wrap" id="linaje" aria-labelledby="lineage-title">
-      <div class="lineage-heading">
-        <div><p class="section-kicker">02 / UNA DINASTÍA EN CONFLICTO</p><h2 id="lineage-title">El <em>linaje</em></h2></div>
-        <p>Un legado familiar que atraviesa generaciones y define la historia de Tekken.</p>
-      </div>
-      <div class="lineage-grid">
-        <article class="lineage-card lineage-featured">
-          <span class="lineage-number">01</span><span class="lineage-relation">PATRIARCA</span>
-          <h3>Heihachi<br>Mishima</h3><p>El hombre que impuso su voluntad sobre la familia y la Zaibatsu.</p>
+      <div class="timeline-list">
+        <article class="event" data-characters="heihachi kazuya">
+          <div class="event-marker"><span>01</span></div>
+          <div class="event-card"><p class="event-era">EL COMIENZO</p><h3>La prueba de Heihachi</h3><p>El patriarca somete a su hijo Kazuya a una prueba brutal. La herida que deja aquel momento alimenta una rivalidad que marcará a toda la familia.</p><span class="event-tag">HEIHACHI · KAZUYA</span></div>
         </article>
-        <div class="lineage-connector" aria-hidden="true">↓</div>
-        <article class="lineage-card">
-          <span class="lineage-number">02</span><span class="lineage-relation">HIJO</span>
-          <h3>Kazuya<br>Mishima</h3><p>Su rivalidad con Heihachi marcó el destino de ambos.</p>
+        <article class="event" data-characters="heihachi kazuya">
+          <div class="event-marker"><span>02</span></div>
+          <div class="event-card"><p class="event-era">EL PRIMER TORNEO</p><h3>Una revancha en el ring</h3><p>Kazuya regresa convertido en un luchador formidable y desafía el control de su padre sobre la Mishima Zaibatsu.</p><span class="event-tag">TORNEO · ZAIBATSU</span></div>
         </article>
-        <div class="lineage-connector" aria-hidden="true">↓</div>
-        <article class="lineage-card">
-          <span class="lineage-number">03</span><span class="lineage-relation">NIETO</span>
-          <h3>Jin<br>Kazama</h3><p>La siguiente generación, atrapada en el conflicto Mishima.</p>
+        <article class="event" data-characters="heihachi jin">
+          <div class="event-marker"><span>03</span></div>
+          <div class="event-card"><p class="event-era">UNA NUEVA GENERACIÓN</p><h3>Entra Jin Kazama</h3><p>El nieto de Heihachi busca respuestas y entrenamiento. Su llegada abre otro capítulo en un conflicto que se transmite de generación en generación.</p><span class="event-tag">JIN · LEGADO</span></div>
+        </article>
+        <article class="event" data-characters="heihachi kazuya jin">
+          <div class="event-marker"><span>04</span></div>
+          <div class="event-card"><p class="event-era">EL CONFLICTO ESCALA</p><h3>El poder cambia de manos</h3><p>La lucha por el mando de la Zaibatsu se convierte en una guerra abierta. Cada miembro de la familia persigue su propio destino.</p><span class="event-tag">FAMILIA · PODER</span></div>
+        </article>
+        <article class="event" data-characters="heihachi kazuya jin">
+          <div class="event-marker"><span>05</span></div>
+          <div class="event-card"><p class="event-era">EL LEGADO CONTINÚA</p><h3>Un linaje sin descanso</h3><p>La historia Mishima sigue evolucionando: las decisiones del pasado reverberan en las nuevas generaciones y en cada torneo.</p><span class="event-tag">SAGA · FUTURO</span></div>
         </article>
       </div>
     </section>
-
-    <section class="quote-section" aria-label="Cita sobre el legado de Heihachi">
-      <span class="quote-mark" aria-hidden="true">“</span>
-      <blockquote>El poder no se hereda.<br><em>Se demuestra.</em></blockquote>
-      <p>EL ESPÍRITU MISHIMA</p>
-    </section>
+    <section class="closing"><p>EL PUÑO DE HIERRO NO OLVIDA</p><a href="#top">Volver al inicio ↑</a></section>
   </main>
-
-  <footer class="site-footer">
-    <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">M</span><span>ARCHIVO <b>MISHIMA</b></span></a>
-    <p>Un homenaje de fans al universo Tekken.</p>
-    <a class="back-top" href="#top">Volver arriba <span aria-hidden="true">↑</span></a>
-  </footer>
+  <footer><span>ARCHIVO MISHIMA</span><span>Proyecto de fans · Tekken pertenece a sus respectivos titulares</span></footer>
 </body>
 </html>
