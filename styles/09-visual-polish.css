@@ -1,0 +1,13 @@
+.hero-art::before { position: absolute; z-index: 2; inset: 20%; border: 1px solid rgba(255,255,255,.09); border-radius: 50%; content: ""; pointer-events: none; }
+.art-ring-outer::before, .art-ring-outer::after { position: absolute; top: 50%; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); content: ""; }
+.art-ring-outer::before { left: -3px; }
+.art-ring-outer::after { right: -3px; }
+.fact { transition: background .2s ease; }
+.fact:hover { background: rgba(255,255,255,.025); }
+.lineage-card { box-shadow: 0 16px 40px rgba(0,0,0,.12); }
+.lineage-card h3 { letter-spacing: -.015em; }
+.quote-section { border-top: 1px solid rgba(216,182,109,.12); border-bottom: 1px solid rgba(216,182,109,.12); }
+@media (min-width: 761px) {
+  .hero-art { margin-right: clamp(0rem, 3vw, 3rem); }
+  .bio-copy { padding-top: .25rem; }
+}
