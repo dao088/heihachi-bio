@@ -34,6 +34,11 @@ h1 em { color: var(--red); font-style: normal; }
 .section-title .kicker { color: var(--red); }
 h2 { margin: 0; font-size: clamp(2.6rem, 6vw, 4.7rem); line-height: .9; }
 .section-title > p { max-width: 290px; margin: 0 0 .3rem; color: var(--muted); font-size: .83rem; line-height: 1.65; }
+.filters { display: flex; flex-wrap: wrap; gap: .55rem; margin: -1.3rem 0 1.8rem 4.5rem; }
+.filter { min-height: 40px; padding: 0 .9rem; border: 1px solid var(--line); background: transparent; color: var(--muted); font: inherit; font-size: .72rem; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+.filter:hover, .filter.is-active { border-color: var(--gold); background: rgba(216,182,109,.1); color: var(--gold); }
+.filter:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.event[hidden] { display: none; }
 .timeline-list { position: relative; }
 .timeline-list::before { position: absolute; top: 0; bottom: 1rem; left: 23px; width: 1px; background: linear-gradient(var(--red), rgba(216,182,109,.3)); content: ""; }
 .event { position: relative; display: grid; grid-template-columns: 48px 1fr; gap: 1.5rem; padding-bottom: 1.2rem; }
@@ -54,6 +59,7 @@ footer { display: flex; justify-content: space-between; gap: 1rem; padding: 1.2r
   .intro { min-height: 450px; padding-block: 4rem; }
   .section-title { align-items: flex-start; flex-direction: column; gap: .8rem; }
   .timeline { padding-block: 4rem; }
+  .filters { margin: -1.3rem 0 1.6rem 2.8rem; }
   .event { grid-template-columns: 34px 1fr; gap: .8rem; }
   .event-marker { width: 34px; height: 34px; font-size: .58rem; }
   .timeline-list::before { left: 16px; }
