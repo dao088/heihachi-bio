@@ -61,3 +61,21 @@ filterButtons.forEach((button) => {
 });
 
 searchInput.addEventListener("input", updateEvents);
+
+const readingProgress = document.querySelector(".reading-progress");
+const progressFill = readingProgress.querySelector("span");
+let progressFrame = 0;
+
+function updateReadingProgress() {
+  const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = scrollableHeight > 0 ? Math.round((window.scrollY / scrollableHeight) * 100) : 0;
+  progressFill.style.transform = `scaleX(${progress / 100})`;
+  readingProgress.setAttribute("aria-valuenow", String(progress));
+  progressFrame = 0;
+}
+
+window.addEventListener("scroll", () => {
+  if (!progressFrame) progressFrame = window.requestAnimationFrame(updateReadingProgress);
+}, { passive: true });
+window.addEventListener("resize", updateReadingProgress);
+updateReadingProgress();
