@@ -1,0 +1,10 @@
+.button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 1.5rem; padding: 0 1.15rem; font-size: .78rem; font-weight: 700; transition: transform .2s var(--ease-out), background .2s ease, border-color .2s ease, color .2s ease; }
+.button-primary { border: 1px solid var(--red); background: var(--red); color: white; }
+.button-primary:hover { transform: translateY(-2px); border-color: #ef5960; background: #e13a43; }
+.button-primary span { font-size: 1.05rem; transition: transform .2s ease; }
+.button-primary:hover span { transform: translateY(3px); }
+.button:active { transform: translateY(0) scale(.98); }
+.site-nav a { position: relative; }
+.site-nav a::after { position: absolute; right: 0; bottom: .45rem; left: 0; height: 1px; background: var(--gold); content: ""; transform: scaleX(0); transform-origin: left; transition: transform .2s ease; }
+.site-nav a:hover::after, .site-nav a:focus-visible::after { transform: scaleX(1); }
+html:focus-within { scroll-behavior: smooth; }
