@@ -33,6 +33,12 @@
         <button class="filter" type="button" data-filter="kazuya" aria-pressed="false">Kazuya</button>
         <button class="filter" type="button" data-filter="jin" aria-pressed="false">Jin</button>
       </div>
+      <label class="search-wrap">
+        <span class="visually-hidden">Buscar en los eventos de la cronología</span>
+        <span aria-hidden="true">⌕</span>
+        <input id="event-search" type="search" placeholder="Buscar personaje o acontecimiento…">
+      </label>
+      <p class="results-count" id="results-count" aria-live="polite"></p>
       <div class="timeline-list">
         <article class="event" data-characters="heihachi kazuya">
           <div class="event-marker"><span>01</span></div>
